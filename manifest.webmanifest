@@ -1,20 +1,20 @@
 {
   "name": "PWA Geolocalización",
   "short_name": "GeoPWA",
-  "start_url": "/geolocalizacionPWA.github.io",
-  "scope": "/geolocalizacionPWA.github.io/",
+  "start_url": "./geolocalizacionPWA.github.io",
+  "scope": "./geolocalizacionPWA.github.io/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#2563eb",
   "icons": [
     {
-      "src": "/geolocalizacionPWA.github.io/imagenes/icons/icon-192.png",
+      "src": "./geolocalizacionPWA.github.io/imagenes/icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/geolocalizacionPWA.github.io/imagenes/icons/icon-512.png",
+      "src": "./geolocalizacionPWA.github.io/imagenes/icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"

@@ -11,4 +11,4 @@ self.addEventListener("activate", (event) => {
 });
 
 // En esta práctica no interceptamos fetch.
-self.addEventListener("fetch", () => {});
+
